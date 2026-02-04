@@ -16,4 +16,4 @@ This project is built using Power BI to analyze employee data and identify key H
 - Job Role Analysis
 
 ## Dashboard Preview
-(Add screenshots here)
+<img width="886" height="494" alt="Power BI Desktop 03-02-2026 22_33_36" src="https://github.com/user-attachments/assets/f08de68b-82f7-46d9-b45d-d2709ed070af" />
